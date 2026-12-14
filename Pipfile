@@ -7,6 +7,6 @@ name = "pypi"
 kubernetes = "~=37.0"
 
 [dev-packages]
-black = "~=26.10"
+black = "~=26.12"
 flake8 = "~=7.5"
 isort = "~=9.0"
